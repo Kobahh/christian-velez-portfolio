@@ -309,13 +309,15 @@
         <div>
           <div class="project-title">Personal Expense Tracker</div>
           <p class="project-desc">
-            A full-stack web app built with Python, Flask, and SQLite. Features user authentication with hashed passwords and sessions, full CRUD on expenses scoped per user, and a summary dashboard powered by SQL aggregation. Deployed to production with Gunicorn.
+            A full-stack web app built with Python, Flask, and SQLite. Features user authentication with hashed passwords and sessions, full CRUD on expenses scoped per user, and a summary dashboard powered by SQL aggregation. Hardened against CSRF with Flask-WTF tokens, POST-only delete and logout, and SameSite cookies. Tested with pytest and GitHub Actions CI, and deployed to production with Gunicorn on Render.
           </p>
           <div class="project-tags">
             <span class="tag">Python</span>
             <span class="tag">Flask</span>
             <span class="tag">SQL</span>
             <span class="tag">Git / GitHub</span>
+            <span class="tag">pytest</span>
+            <span class="tag">GitHub Actions</span>
             <span class="tag">Linux</span>
             <span class="tag">Deployment</span>
           </div>
@@ -436,7 +438,7 @@ As part of my role at Go Summa, contributed to building and managing custom peer
       </div>
       <div class="skill-row">
         <span class="skill-name">Flask</span>
-        <span class="skill-note">Routing, templating, sessions, auth</span>
+        <span class="skill-note">Routing, templating, sessions, auth, CSRF protection</span>
       </div>
       <div class="skill-row">
         <span class="skill-name">SQL</span>
@@ -449,6 +451,10 @@ As part of my role at Go Summa, contributed to building and managing custom peer
       <div class="skill-row">
         <span class="skill-name">Linux</span>
         <span class="skill-note">Command line, shell workflows</span>
+      </div>
+      <div class="skill-row">
+        <span class="skill-name">Testing / CI</span>
+        <span class="skill-note">pytest, GitHub Actions</span>
       </div>
       <div class="skill-row">
         <span class="skill-name">Deployment</span>
